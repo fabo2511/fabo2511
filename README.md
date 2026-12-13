@@ -2,7 +2,7 @@
 
 ### 💻 Desarrollador Web en formación | Estudiante de Ingeniería de Software
 
-📍 Bogotá, Colombia 🇨🇴
+📍 Bogotá, Colombia 
 
 ## 🚀 Sobre mí
 
