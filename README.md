@@ -2,21 +2,20 @@
 
 ### 💻 Desarrollador Web en formación | Estudiante de Ingeniería de Software
 
-📍 Bogotá, Colombia 
+📍 Bogotá, Colombia
 
 ## 🚀 Sobre mí
 
 Soy estudiante de Ingeniería de Software y complemento mi formación
 con el programa de Desarrollo Web de TripleTen.
 
-Me interesa crear experiencias web modernas, funcionales y adaptables
-a diferentes dispositivos.
+Desarrollo sitios web utilizando HTML y CSS, aplicando buenas prácticas
+de organización del código, diseño adaptable y control de versiones.
 
-- 🎓 Estudiante de Ingeniería de Software.
-- 💻 Desarrollador Full Stack en formación.
-- 🌱 Actualmente aprendiendo JavaScript.
-- 🎯 Buscando mi primera oportunidad como desarrollador web junior.
-- 📚 Interesado en el aprendizaje continuo y la resolución de problemas.
+Actualmente estoy fortaleciendo mis conocimientos en JavaScript
+y lógica de programación.
+
+🎯 Busco mi primera oportunidad profesional como desarrollador web junior.
 
 ## 🛠️ Tecnologías y herramientas
 
@@ -26,110 +25,51 @@ a diferentes dispositivos.
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
 ## 📂 Proyectos destacados
 
 ### 🌐 Portafolio personal
 
-Sitio web personal desarrollado para presentar mis habilidades,
-proyectos y formación profesional.
+Sitio web adaptable a diferentes dispositivos donde presento
+mis habilidades, formación y proyectos de desarrollo web.
 
-- Diseño responsive.
-- HTML semántico.
-- CSS Grid y Flexbox.
-- Adaptación a dispositivos móviles.
-- Publicación mediante GitHub Pages.
+**Tecnologías:** HTML5, CSS3, Flexbox, CSS Grid y GitHub Pages.
 
-[🚀 Ver proyecto](https://fabo2511.github.io/web_project_portfolio_es/)
-
+[🚀 Ver proyecto](https://fabo2511.github.io/web_project_portfolio_es/) |
 [💻 Ver código](https://github.com/fabo2511/web_project_portfolio_es)
 
 ---
 
-# ☕ Triple Espresso | Cafetería
+### ☕ Triple Espresso | Cafetería
 
-Sitio web de una cafetería desarrollado durante mi formación
-como desarrollador web en TripleTen.
+Sitio web para una cafetería con formulario de reservaciones,
+validación de campos y navegación entre secciones.
 
-El proyecto presenta información del establecimiento, horarios
-de atención y un formulario para solicitar reservaciones.
+**Tecnologías:** HTML5, CSS3, Flexbox y metodología BEM.
 
-## 🚀 Demostración
-
-[Visitar sitio web](https://fabo2511.github.io/web_project_coffeeshop_es/)
-
-## 🛠️ Tecnologías utilizadas
-
-- HTML5
-- CSS3
-- Flexbox
-- Metodología BEM
-- Git y GitHub
-- GitHub Pages
-- Figma
-
-## 📋 Características
-
-- Estructura HTML semántica.
-- Formulario de reservaciones.
-- Validación de campos mediante HTML5.
-- Navegación entre secciones.
-- Efectos visuales mediante CSS.
-- Integración de imágenes y recursos SVG.
-
-## 📚 Lo que aprendí
-
-Durante el desarrollo de este proyecto aprendí a:
-
-- Interpretar diseños realizados en Figma.
-- Organizar estilos mediante la metodología BEM.
-- Distribuir elementos utilizando Flexbox.
-- Crear formularios con validaciones.
-- Gestionar versiones del código mediante Git.
-- Publicar proyectos utilizando GitHub Pages.
-
-## 💻 Cómo ejecutar el proyecto
-
-1. Clonar el repositorio:
-
-    git clone https://github.com/fabo2511/web_project_coffeeshop_es.git
-
-2. Abrir la carpeta del proyecto en Visual Studio Code.
-3. Abrir el archivo index.html en el navegador
-   o utilizar la extensión Live Server.
-
-## 🔮 Mejoras futuras
-
-- Optimizar la experiencia en dispositivos móviles.
-- Incorporar funcionalidades con JavaScript.
-- Implementar un sistema de reservas con almacenamiento de datos.
-
-## 👨‍💻 Autor
-
-Edgar Fabián Salcedo Salcedo
-
-Estudiante de Ingeniería de Software y Desarrollo Web.
-
-- [GitHub](https://github.com/fabo2511)
-- [Portafolio](https://fabo2511.github.io/web_project_portfolio_es/)
-- [LinkedIn](https://www.linkedin.com/in/fabian-salcedo-b69213306/)
+[🚀 Ver proyecto](https://fabo2511.github.io/web_project_coffeeshop_es/) |
+[💻 Ver código](https://github.com/fabo2511/web_project_coffeeshop_es)
 
 ---
 
-Proyecto académico desarrollado durante mi formación en TripleTen.
-
 ## 📚 Actualmente aprendiendo
 
-- JavaScript
-- Lógica de programación
-- Manipulación del DOM
-- Desarrollo web Full Stack
+- JavaScript y lógica de programación.
+- Manipulación del DOM.
+- Desarrollo de aplicaciones web interactivas.
+- Desarrollo Full Stack.
+
+## 🎓 Formación
+
+- Ingeniería de Software — En curso.
+- Desarrollo Web — TripleTen.
 
 ## 📫 Contacto
 
-🌐 [Mi portafolio](https://fabo2511.github.io/web_project_portfolio_es/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/fabian-salcedo-b69213306/)
 
-💻 [Mi GitHub](https://github.com/fabo2511)
+[![Portfolio](https://img.shields.io/badge/PORTAFOLIO-6C63FF?style=for-the-badge&logoColor=white)](https://fabo2511.github.io/web_project_portfolio_es/)
 
 ---
 
